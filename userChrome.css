@@ -1,0 +1,137 @@
+/*
+ * Layout: URL Bar (Left) | Tabs (Right)
+ */
+
+/* --- VARIABLES --- */
+:root {
+  --TabsHeight: 36;
+  --NavbarWidth: 26; /* URL bar width (% of screen) */
+  --tab-border-radius: 0px !important;
+}
+
+/* --- HIDE UNNECESSARY ELEMENTS --- */
+#PanelUI-button,
+#back-button,
+#forward-button,
+#unified-extensions-button,
+#alltabs-button,
+#identity-permission-box,
+#star-button-box,
+#identity-icon-box,
+#picture-in-picture-button,
+#tracking-protection-icon-container,
+#reader-mode-button,
+#translations-button,
+.titlebar-spacer,
+#urlbar .search-one-offs {
+  display: none !important;
+}
+
+/* --- REMOVE CLOSE BUTTONS --- */
+.tab-close-button {
+  display: none !important;
+  visibility: collapse !important;
+}
+
+.titlebar-buttonbox-container,
+.titlebar-buttonbox {
+  display: none !important;
+}
+
+#stop-reload-button {
+  display: none !important;
+}
+
+/* --- LAYOUT --- */
+
+/* Tabs toolbar on the right */
+#TabsToolbar {
+  min-height: calc(var(--TabsHeight) * 1px) !important;
+  max-height: calc(var(--TabsHeight) * 1px) !important;
+  margin-left: calc(var(--NavbarWidth) * 1vw) !important;
+  margin-right: 0 !important;
+}
+
+/* URL bar on the left */
+#nav-bar {
+  margin-top: calc(var(--TabsHeight) * -1px) !important;
+  height: calc(var(--TabsHeight) * 1px) !important;
+  margin-left: 0 !important;
+  margin-right: calc(100vw - (var(--NavbarWidth) * 1vw)) !important;
+  width: calc(var(--NavbarWidth) * 1vw) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  z-index: 100 !important;
+}
+
+/* --- URL BAR STYLING --- */
+#urlbar-background {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+#urlbar-input {
+  text-align: left !important;
+  padding-left: 10px !important;
+}
+
+/* Fix dropdown overflow */
+#urlbar[breakout][breakout-extend] {
+  top: 0 !important;
+  left: 0 !important;
+  width: calc(var(--NavbarWidth) * 1vw) !important;
+  height: auto !important;
+}
+
+#urlbar[breakout][breakout-extend] > #urlbar-background {
+  animation: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+  background: var(--toolbar-bgcolor) !important;
+}
+
+#urlbar-results {
+  max-width: calc(var(--NavbarWidth) * 1vw) !important;
+  width: calc(var(--NavbarWidth) * 1vw) !important;
+}
+
+#urlbar-container,
+#urlbar-input-container {
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 100% !important;
+}
+
+/* --- TAB STYLING --- */
+
+* {
+  font-family: "JetBrains Mono Nerd Font", monospace !important;
+  font-weight: 500 !important;
+  font-size: 13px !important;
+}
+
+/* Active tab with colored top border */
+.tab-background[selected="true"] {
+  background: var(--tab-bgcolor) !important;
+  border-top: 2px solid var(--tab-bgcolor) !important;
+  opacity: 1 !important;
+}
+
+.tab-background:not([selected="true"]) {
+  opacity: 0.4 !important;
+}
+
+.tab-label-container {
+  justify-content: center !important;
+}
+
+/* Clean borders */
+#navigator-toolbox {
+  border: none !important;
+}
+
+.tabbrowser-tab::after,
+.tabbrowser-tab::before {
+  border: none !important;
+}
