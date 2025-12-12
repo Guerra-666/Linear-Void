@@ -12,13 +12,13 @@ While it was crafted on **Arch Linux** to complement tiling window managers (lik
 
 ## Screenshots
 
-![Example 1](.Examples/example.png)
+![Example 1](./Examples/example.png)
 _Clean home page with minimal UI_
 
-![Example 2](.Examples/example2.png)
+![Example 2](./Examples/example2.png)
 _TypeScript website with adaptive colors_
 
-![Example 3](.Examples/example3.png)
+![Example 3](./Examples/example3.png)
 _Vercel website showing seamless integration_
 
 - **Distraction-Free:** Navigation buttons and window controls are hidden to reclaim space. Ideally suited for setups where you control windows via your OS or WM.
